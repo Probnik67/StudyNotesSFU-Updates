@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "0.8.65",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.65-release.apk",
-  "notes": "Тест OCR: новые правила при подключении экспериментального backend. Режим отображается в черновике.",
+  "versionCode": 93,
+  "versionName": "0.8.66",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.66-release.apk",
+  "notes": "Тест OCR: выбор основного или прямого адреса Vercel без повторной оплаты при сбое.",
   "required": false
 }
