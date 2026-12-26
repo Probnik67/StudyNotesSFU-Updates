@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "0.8.70",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.70-release.apk",
-  "notes": "Test: локальная история черновиков, предупреждения об исчезнувших формулах и восстановление версий без OCR.",
+  "versionCode": 98,
+  "versionName": "0.8.71",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.71-release.apk",
+  "notes": "Test: читаемые снимки, постраничная диагностика OCR, моноширинный просмотр формул, сравнение изменений текста.",
   "required": false
 }
