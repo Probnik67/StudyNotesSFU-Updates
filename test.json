@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "0.8.75",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.75-release.apk",
-  "notes": "Test: завершение входа ChatGPT только после возвращения в приложение и проверки сети.",
+  "versionCode": 103,
+  "versionName": "0.8.76",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.76-release.apk",
+  "notes": "Test: улучшенное чтение, выборочная перепроверка, научный веб-отчёт, диагностика сети и токенов ChatGPT.",
   "required": false
 }
