@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "0.8.73",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.73-release.apk",
-  "notes": "Test: отдельный экспериментальный вход через ChatGPT, выбор модели, прямое распознавание фото, сохранение версий. Платный API остаётся отдельным.",
+  "versionCode": 101,
+  "versionName": "0.8.74",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.74-release.apk",
+  "notes": "Test: диагностика прямого соединения OpenAI, этапы входа ChatGPT и безопасная обработка сетевых ошибок.",
   "required": false
 }
