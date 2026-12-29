@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "0.8.79",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.79-release.apk",
-  "notes": "Test: логические абзацы, переносы слов и продолжения формул при новом OCR; копирование отдельного конспекта. Сохранённые чистовики не меняются.",
+  "versionCode": 107,
+  "versionName": "0.8.80",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.80-release.apk",
+  "notes": "Test: логические абзацы, переносы слов и формул, подтверждённый повтор математического знака при переносе; копирование отдельного конспекта. Сохранённые чистовики не меняются.",
   "required": false
 }
