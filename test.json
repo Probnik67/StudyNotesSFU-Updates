@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "0.8.78",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.78-release.apk",
-  "notes": "Test: добавление прошлых конспектов вне расписания, выбор дисциплины и даты, копирование диагностики и научного отчёта.",
+  "versionCode": 106,
+  "versionName": "0.8.79",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.79-release.apk",
+  "notes": "Test: логические абзацы, переносы слов и продолжения формул при новом OCR; копирование отдельного конспекта. Сохранённые чистовики не меняются.",
   "required": false
 }
