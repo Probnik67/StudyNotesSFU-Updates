@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "0.8.81",
-  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.81-release.apk",
-  "notes": "Test: тайм-аут ожидания данных 300 с; сохранение этапов OCR и возобновление без повторной отправки завершённых запросов; диагностика ошибки и сохранение без оставшихся проверок. Сохранённые чистовики не меняются.",
+  "versionCode": 109,
+  "versionName": "0.8.82",
+  "apkUrl": "https://raw.githubusercontent.com/Probnik67/StudyNotesSFU-Updates/main/apk/StudyNotesSFU-v0.8.82-release.apk",
+  "notes": "Test: компактная копия фото для повторной сверки проблемной страницы и пропуск именно её сверки; сохранение прогресса 0.8.81, расширенная диагностика. Сохранённые чистовики не меняются.",
   "required": false
 }
